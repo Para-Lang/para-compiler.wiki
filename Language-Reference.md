@@ -5,9 +5,9 @@ Welcome to the Para-C Language Reference,
 This section of the wiki serves to provide information about the base Para-C language, syntax, libraries and usages of it. 
 
 ## Table of Content
-- [Project Structure](#project-structure)
-  - [Project Configuration](#project-configuration)
-  - [Program Structure](#program-structure)
+- [Program Structure](#project-structure)
+  - [Structure](#program-structure)
+  - [Configuration](#project-configuration)
   - [Declarations and Definitions](#declarations-and-definitions)
   - [Functions](#functions)
   - [Blocks](#blocks)
@@ -26,9 +26,9 @@ This section of the wiki serves to provide information about the base Para-C lan
 
 ## Project Structure
 
-### Project Configuration
+### Structure
 
-### Program Structure
+### Configuration
 
 ### Declarations and Definitions
 
